@@ -1,0 +1,10 @@
+name: ara3393
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Codes & Ciphers Challenge Generator — generates deterministic letter codes challenges with score, time budget and a seed target (ARA 3393, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3393:
+    main: src/main.cr
